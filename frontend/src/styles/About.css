@@ -1,0 +1,309 @@
+.about-page {
+  padding-bottom: 50px;
+}
+
+/* About Hero */
+.about-hero {
+  background-color: var(--primary-color);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  margin-bottom: 50px;
+}
+
+.about-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.about-hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* About Section */
+.about-section {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  margin-bottom: 50px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-content {
+  flex: 1;
+  padding-right: 30px;
+}
+
+.about-content h2 {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  margin-bottom: 15px;
+  line-height: 1.7;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow);
+}
+
+/* Mission Section */
+.mission-section {
+  padding: 50px 20px;
+  background-color: var(--background-alt);
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.mission-section h2 {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+}
+
+.mission-section h2::after {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 3px;
+  background-color: var(--secondary-color);
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.mission-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mission-card {
+  flex: 1;
+  min-width: 300px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow);
+  text-align: left;
+}
+
+.mission-card h3 {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.mission-card p {
+  line-height: 1.7;
+}
+
+/* Values Section */
+.values-section {
+  padding: 50px 20px;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.values-section h2 {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+}
+
+.values-section h2::after {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 3px;
+  background-color: var(--secondary-color);
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.values-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.value-card {
+  flex: 1;
+  min-width: 200px;
+  max-width: 250px;
+  background-color: white;
+  padding: 25px 20px;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow);
+  transition: transform 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+}
+
+.value-card h3 {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.value-card p {
+  color: var(--text-light);
+}
+
+/* Faculty Section */
+.faculty-section {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  margin-bottom: 50px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.faculty-image {
+  flex: 1;
+  padding-right: 30px;
+}
+
+.faculty-image img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow);
+}
+
+.faculty-content {
+  flex: 1;
+}
+
+.faculty-content h2 {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.faculty-content p {
+  margin-bottom: 15px;
+  line-height: 1.7;
+}
+
+/* Facilities Section */
+.facilities-section {
+  padding: 50px 20px;
+  background-color: var(--background-alt);
+  text-align: center;
+}
+
+.facilities-section h2 {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+}
+
+.facilities-section h2::after {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 3px;
+  background-color: var(--secondary-color);
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.facilities-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.facility-card {
+  flex: 1;
+  min-width: 200px;
+  max-width: 250px;
+  background-color: white;
+  padding: 25px 20px;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow);
+  transition: transform 0.3s ease;
+}
+
+.facility-card:hover {
+  transform: translateY(-5px);
+}
+
+.facility-card h3 {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.facility-card p {
+  color: var(--text-light);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .about-content h2,
+  .faculty-content h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-section,
+  .faculty-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-content,
+  .faculty-content {
+    padding-right: 0;
+    margin-bottom: 30px;
+  }
+
+  .faculty-section {
+    flex-direction: column-reverse;
+  }
+
+  .faculty-image {
+    padding-right: 0;
+  }
+
+  .mission-card,
+  .value-card,
+  .facility-card {
+    min-width: 100%;
+  }
+}

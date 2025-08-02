@@ -1,0 +1,222 @@
+.course-details-page {
+  padding-bottom: 50px;
+}
+
+/* Course Hero */
+.course-hero {
+  background-color: var(--primary-color);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  margin-bottom: 50px;
+}
+
+.course-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.course-hero p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Course Content */
+.course-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.course-info {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.course-description {
+  flex: 2;
+}
+
+.course-description h2 {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.course-description p {
+  line-height: 1.6;
+}
+
+.course-meta {
+  flex: 1;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.meta-item h3 {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  margin-bottom: 5px;
+}
+
+.meta-item p {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+/* Course Episodes */
+.course-episodes {
+  margin-bottom: 50px;
+}
+
+.course-episodes h2 {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.episodes-list {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow);
+  overflow: hidden;
+}
+
+.episode-item {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.episode-item:last-child {
+  border-bottom: none;
+}
+
+.episode-number {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--background-alt);
+  color: var(--primary-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  margin-right: 15px;
+}
+
+.episode-info h3 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* Enrollment Section */
+.enrollment-section {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow);
+  padding: 30px;
+  text-align: center;
+}
+
+.enrollment-section h2 {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.enrollment-section p {
+  margin-bottom: 25px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.enroll-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.enroll-button {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.enroll-button:hover {
+  background-color: var(--primary-dark);
+  color: white;
+}
+
+.back-button {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+/* Loading and Error Containers */
+.loading-container,
+.error-container {
+  text-align: center;
+  padding: 40px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow);
+  margin: 50px auto;
+  max-width: 600px;
+}
+
+.error-container {
+  color: var(--danger-color);
+}
+
+.error-container .back-button {
+  margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .course-info {
+    flex-direction: column;
+  }
+  
+  .course-meta {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  
+  .meta-item {
+    flex: 1;
+    min-width: 120px;
+  }
+  
+  .enroll-actions {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,317 @@
+.admissions-page {
+  padding-bottom: 50px;
+}
+
+/* Admissions Hero */
+.admissions-hero {
+  background-color: var(--primary-color);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  margin-bottom: 50px;
+}
+
+.admissions-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.admissions-hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Tabs */
+.admissions-tabs {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.tabs-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--border-color);
+  flex-wrap: wrap;
+}
+
+.tab-button {
+  padding: 12px 20px;
+  background-color: transparent;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-light);
+  cursor: pointer;
+  transition: var(--transition);
+  position: relative;
+}
+
+.tab-button.active {
+  color: var(--primary-color);
+}
+
+.tab-button.active::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: var(--primary-color);
+}
+
+.tab-content {
+  padding: 20px 0;
+}
+
+.tab-content h2 {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Requirements Tab */
+.requirements-tab {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.requirements-section {
+  margin-bottom: 30px;
+}
+
+.requirements-section h3 {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.requirements-section ul,
+.documents-section ul {
+  padding-left: 20px;
+}
+
+.requirements-section ul li,
+.documents-section ul li {
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 15px;
+  list-style-type: none;
+}
+
+.requirements-section ul li::before,
+.documents-section ul li::before {
+  content: "•";
+  color: var(--primary-color);
+  position: absolute;
+  left: 0;
+}
+
+.documents-section {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid var(--border-color);
+}
+
+.documents-section h3 {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+/* Process Tab */
+.process-tab {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.process-steps {
+  margin-bottom: 40px;
+}
+
+.process-step {
+  display: flex;
+  margin-bottom: 30px;
+}
+
+.step-number {
+  width: 40px;
+  height: 40px;
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-content h3 {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.important-dates {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid var(--border-color);
+}
+
+.important-dates h3 {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.dates-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dates-table th,
+.dates-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dates-table th {
+  background-color: var(--background-alt);
+  font-weight: 600;
+}
+
+.dates-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Fees Tab */
+.fees-tab {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.fees-tab > p {
+  margin-bottom: 30px;
+}
+
+.fee-tables {
+  margin-bottom: 40px;
+}
+
+.fee-table-container {
+  margin-bottom: 30px;
+}
+
+.fee-table-container h3 {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.fee-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.fee-table th,
+.fee-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.fee-table th {
+  background-color: var(--background-alt);
+  font-weight: 600;
+}
+
+.fee-table tr:last-child td {
+  border-bottom: none;
+}
+
+.payment-info,
+.scholarship-info {
+  margin-top: 30px;
+}
+
+.payment-info h3,
+.scholarship-info h3 {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.payment-info ul {
+  padding-left: 20px;
+  margin-bottom: 15px;
+}
+
+.payment-info ul li {
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 15px;
+  list-style-type: none;
+}
+
+.payment-info ul li::before {
+  content: "•";
+  color: var(--primary-color);
+  position: absolute;
+  left: 0;
+}
+
+/* Apply Tab */
+.apply-tab {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.apply-tab > p {
+  margin-bottom: 30px;
+}
+
+.application-form {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tabs-container {
+    flex-wrap: wrap;
+  }
+
+  .tab-button {
+    flex: 1;
+    min-width: 120px;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .process-step {
+    flex-direction: column;
+  }
+
+  .step-number {
+    margin-bottom: 15px;
+  }
+
+  .dates-table,
+  .fee-table {
+    display: block;
+    overflow-x: auto;
+  }
+}
